@@ -1,0 +1,108 @@
+{
+  "planets": [
+    {
+      "id": 1,
+      "name": "Mercury",
+      "image": "https://cdn.pixabay.com/photo/2013/07/18/10/56/mercury-163610_640.jpg",
+      "description": "The smallest planet and closest to the Sun",
+      "facts": [
+        "No atmosphere",
+        "Extreme temperatures",
+        "88 Earth days to orbit the Sun"
+      ],
+      "distance": "36 million miles from Sun",
+      "composition": "Rocky planet with iron core"
+    },
+    {
+      "id": 2,
+      "name": "Venus",
+      "image": "https://cdn.pixabay.com/photo/2013/07/18/10/56/venus-163611_640.jpg",
+      "description": "The hottest planet with thick, toxic atmosphere",
+      "facts": [
+        "Hottest planet in solar system",
+        "Retrograde rotation",
+        "225 Earth days to orbit the Sun"
+      ],
+      "distance": "67 million miles from Sun",
+      "composition": "Rocky planet with dense atmosphere"
+    },
+    {
+      "id": 3,
+      "name": "Earth",
+      "image": "https://cdn.pixabay.com/photo/2011/12/14/12/21/earth-11015_640.jpg",
+      "description": "Our home planet with water and life",
+      "facts": [
+        "Only known planet with life",
+        "71% covered by water",
+        "365.25 days to orbit the Sun"
+      ],
+      "distance": "93 million miles from Sun",
+      "composition": "Rocky planet with oxygen atmosphere"
+    },
+    {
+      "id": 4,
+      "name": "Mars",
+      "image": "https://cdn.pixabay.com/photo/2013/07/18/10/56/mars-163612_640.jpg",
+      "description": "The Red Planet with polar ice caps",
+      "facts": [
+        "Has the largest volcano in solar system",
+        "Two small moons",
+        "687 Earth days to orbit the Sun"
+      ],
+      "distance": "142 million miles from Sun",
+      "composition": "Rocky planet with thin atmosphere"
+    },
+    {
+      "id": 5,
+      "name": "Jupiter",
+      "image": "https://cdn.pixabay.com/photo/2013/07/18/10/56/jupiter-163613_640.jpg",
+      "description": "The largest planet, a gas giant with many moons",
+      "facts": [
+        "Largest planet in solar system",
+        "79 known moons",
+        "12 Earth years to orbit the Sun"
+      ],
+      "distance": "484 million miles from Sun",
+      "composition": "Gas giant made mostly of hydrogen"
+    },
+    {
+      "id": 6,
+      "name": "Saturn",
+      "image": "https://cdn.pixabay.com/photo/2013/07/18/10/56/saturn-163614_640.jpg",
+      "description": "The ringed planet with spectacular ring system",
+      "facts": [
+        "Famous for its ring system",
+        "82 known moons",
+        "29 Earth years to orbit the Sun"
+      ],
+      "distance": "887 million miles from Sun",
+      "composition": "Gas giant less dense than water"
+    },
+    {
+      "id": 7,
+      "name": "Uranus",
+      "image": "https://cdn.pixabay.com/photo/2013/07/18/10/56/uranus-163615_640.jpg",
+      "description": "An ice giant that rotates on its side",
+      "facts": [
+        "Rotates on its side",
+        "27 known moons",
+        "84 Earth years to orbit the Sun"
+      ],
+      "distance": "1.8 billion miles from Sun",
+      "composition": "Ice giant with methane atmosphere"
+    },
+    {
+      "id": 8,
+      "name": "Neptune",
+      "image": "https://images.unsplash.com/photo-1446776877081-178bf737b619?w=400&h=400&fit=crop",
+      "description": "The windiest planet in our solar system",
+      "facts": [
+        "Strongest winds in solar system",
+        "14 known moons",
+        "165 Earth years to orbit the Sun"
+      ],
+      "distance": "2.8 billion miles from Sun",
+      "composition": "Ice giant with deep blue color"
+    }
+  ]
+}
